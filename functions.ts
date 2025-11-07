@@ -1,27 +1,18 @@
-
-function add(a : number, b : number) : number{
-    return a + b;
+function logAndThrow(errorMessage:string) : never {
+    console.error(errorMessage);
+    throw new Error(errorMessage)
 }
 
-function log (message : string) : void {
 
-    console.log(message);
+
+const logMsg = (msg:string) => {
+    console.log("Logging message: " + msg)
 }
 
-//never type
-// a function that never returns a value - never completes
-function error (message : string) : never {
-    throw new Error(message);
-}
-//example 1
-function performJob(cb : Function){
-    cb();
-}
-//example 2 
-function performTask(cb : (msg:string) => void){
-    cb("Task completed" );
+//function type definition
+function performJob(cb:(m:string) => void) {
+cb("Helloasdasd");
 }
 
-const logMsg = (msg:string) =>{ console.log(msg)}
 
-performTask(logMsg);
+performJob(logMsg);
