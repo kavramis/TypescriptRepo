@@ -3,8 +3,8 @@ let users : Array<string | number> ;
 users = ['1', 2, '3', 4];
 
 // Tuple type array
-let user: [string, number];
-user = ['1', 2];
+let userx: [string, number];
+userx = ['1', 2];
 //Exactly two elements one string and one number
 
 //----------------------------

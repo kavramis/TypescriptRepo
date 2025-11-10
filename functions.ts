@@ -25,3 +25,18 @@ function performTask(cb : (msg:string) => void){
 const logMsg = (msg:string) =>{ console.log(msg)}
 
 performTask(logMsg);
+
+
+type User = {
+    name : string;
+    id : number;
+    greet : () => string;
+}
+
+let user = {
+    name : "John",
+    id : 1,
+    greet () {
+        return "Hello, " + this.name;
+    }
+}
